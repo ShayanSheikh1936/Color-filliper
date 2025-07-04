@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navContainer
+{
+    margin-top:5px;
+    padding: 30px;
+    background-color: red;
+    border: 1px dotted grey;
+    border-radius: 50px;
+   overflow: hidden;
+   display: flex;
+   gap: 1px;
+   justify-content: space-evenly;
+   margin-bottom: 20px;
+}
+a{
+    text-decoration: none
+}
+.nav-container{
+    display: flex;
+}
+.colorfiliper{
+    font-size: 30px;
+    margin-right:20px ;
+}
+#simple
+{
+    margin-top: 10px;
+    margin-right: 10px;
+}
+.hex
+{
+    margin-top: 10px;
+}
+.container{
+    height: 200px;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.button1
+{
+    display: flex;
+    padding: 20px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+#BackgroundColor
+{
+    margin-bottom: 3px;
+    margin: 10px;
+}
